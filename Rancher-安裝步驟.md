@@ -7,7 +7,7 @@ Rancher文件建議裝三台，最小一台也可以
 1. 設定檔案權限
 ```
 git clone https://github.com/dynasafe/Rancher-issues.git /tmp/Rancher-issues
-chmod -R 707 /tmp/cd Rancher-issues/
+chmod -R 707 /tmp/Rancher-issues/
 cd /tmp/Rancher-issues/rancher-install-script/
 ```
 2. 設定 install-config.yaml    
