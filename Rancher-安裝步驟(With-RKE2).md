@@ -91,5 +91,11 @@ cd /tmp/Rancher-issues/rancher-install-script/
 
 2. 修改第25行url路徑後執行
 ```bash
+yum install -y wget 
+
+wget https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/stable/openshift-client-linux.tar.gz
+tar zxvf openshift-client-linux.tar.gz
+mv kubectl /usr/local/bin
+
 bash /tmp/Rancher-issues/rancher-install-script/3-manager-config.sh
 ```
