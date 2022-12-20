@@ -78,6 +78,7 @@ curl -sfL https://get.rke2.io | INSTALL_RKE2_TYPE="agent" sh
 systemctl enable rke2-agent.service
 systemctl start rke2-agent.service
 ```
+如果服務無法啟動，執行`curl https://<MASTER IP>:9345`，確認是憑證、域名解析或是其他問題
 到Master上執行`kubectl get node`確認成功加入群集
 
 ### Rancher
