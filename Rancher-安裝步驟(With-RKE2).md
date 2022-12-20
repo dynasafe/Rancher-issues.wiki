@@ -54,7 +54,8 @@ source ~/.bashrc
 ```
 
 ### RKE2 Worker
-1. 建立設定檔案
+1. 建立設定檔案   
+需要將設定檔中`MASTER IP`填入Master IP或FQDN
 ```bash
 mkdir -p /etc/rancher/rke2
 
