@@ -28,11 +28,12 @@ ssh docker@<all-node-ip> "docker ps"
 
 5. 安裝rke
 ```
-bash 2-build-rke.sh
+bash /tmp/Rancher-issues/rancher-install-script/2-build-rke.sh
 ```
 
 6. 安裝Rancher   
 script第25行可以調整url
+安裝完成必須要根據設定的url做連線
 ```
 bash 3-manager-config.sh
 ```
