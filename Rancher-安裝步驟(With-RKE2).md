@@ -5,7 +5,18 @@ RKE2以containerd作為runtime，最小需要2台(Master&Worker)
 最小: 2core、 4G   
 
 ### RKE2 Master
-1. 建立設定檔案
+1. 設定Hostname
+```bash
+hostnamectl set-hostname master.rancher.cnsdomain.com
+```
+
+2. 關閉防火牆
+```bash
+systemctl stop firewalld
+systemctl disable firewalld
+```
+
+3. 建立設定檔案
 ```bash
 mkdir -p /etc/rancher/rke2
 
@@ -17,18 +28,18 @@ cluster-domain: "cnsdomain.com"
 EOF
 ```
 
-2. 執行安裝腳本
+4. 執行安裝腳本
 ```bash
 curl -sfL https://get.rke2.io | sh -
 ```
 
-3. 啟動服務
+5. 啟動服務
 ```bash
 systemctl enable rke2-server
 systemctl start rke2-server
 ```
 
-4. Kubernetes設定    
+6. Kubernetes設定    
 在./bashrc增加以下設定
 ```bash
 export PATH=$PATH:/usr/local/bin:/var/lib/rancher/rke2/bin
